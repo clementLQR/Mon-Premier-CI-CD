@@ -1,3 +1,5 @@
+name: Mon premier pipeline CICD
+
 on:
   push:
     branches:
