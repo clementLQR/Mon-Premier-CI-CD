@@ -2,7 +2,91 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Hommage à Louis Choubard</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: "Trebuchet MS", "Arial Rounded MT Bold", sans-serif;
+            background: #10002b;
+            color: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: clamp(1.5rem, 6vw, 5rem) 1rem;
+            display: grid;
+            place-content: center;
+            background:
+                radial-gradient(ellipse at 15% 20%, #ff00b8aa, transparent 38%),
+                radial-gradient(ellipse at 85% 75%, #00e5ffaa, transparent 40%),
+                linear-gradient(135deg, #10002b, #240046 50%, #3c096c);
+            background-size: 180% 180%;
+            animation: neon-drift 12s ease-in-out infinite alternate;
+        }
+
+        h1,
+        p {
+            width: min(100%, 48rem);
+            margin: 0 auto;
+        }
+
+        h1 {
+            padding: clamp(1.5rem, 5vw, 3rem) clamp(1.25rem, 5vw, 3rem) 1rem;
+            border: 2px solid #ff4dff;
+            border-bottom: 0;
+            border-radius: 1.5rem 1.5rem 0 0;
+            background: #18002dcc;
+            box-shadow: 0 0 18px #ff00b8, inset 0 0 24px #ff00b833;
+            color: #fff;
+            font-size: clamp(2rem, 7vw, 4rem);
+            line-height: 1.05;
+            text-align: center;
+            text-shadow: 0 0 8px #ff4dff, 0 0 24px #ff00b8;
+        }
+
+        p {
+            padding: 1rem clamp(1.25rem, 5vw, 3rem);
+            background: #18002dcc;
+            color: #f6eaff;
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        p:last-child {
+            padding-bottom: 2rem;
+            border: 2px solid #00f5d4;
+            border-top: 0;
+            border-radius: 0 0 1.5rem 1.5rem;
+            color: #fff;
+            font-size: clamp(1.3rem, 4vw, 2rem);
+            font-weight: 900;
+            text-shadow: 0 0 10px #00f5d4;
+            box-shadow: 0 12px 35px #00e5ff55, 0 0 18px #00f5d477;
+        }
+
+        @keyframes neon-drift {
+            from {
+                background-position: 0% 0%;
+            }
+
+            to {
+                background-position: 100% 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body {
+                animation: none;
+            }
+        }
+    </style>
 </head>
 <body>
     <h1>Louis Choubard, une personne exceptionnelle</h1>
